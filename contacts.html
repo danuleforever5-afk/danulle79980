@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contacts.css">
+    
+</head>
+<body id="top">
+  <header class="header">
+    <nav>
+      <img src="menu.svg" alt="меню">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="feeding.html">Харчування</a></li>
+        <li><a href="health.html">Здоров'я</a></li>
+        <li><a href="care.html">Догляд</a></li>
+        <li><a href="walking.html">Вигул</a></li>
+        <li><a href="clinics.html">Ветклініки</a></li>
+        <li><a href="contacts.html" class="active">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="logo"><span class="logo-cat">😺</span> Невідомі цікавинки про пухнастиків</div>
+  </header>
+
+  <main class="page">
+    <h1>✉️ Контакти</h1>
+    <p class="intro">Є коментар, відгук, пропозиція чи скарга? Напишіть нам, і повідомлення з'явиться нижче.</p>
+
+    <form id="cform" class="cform" action="https://formspree.io/f/mnpvbkpl" method="POST">
+      <div>
+        <label for="name">Ім'я</label>
+        <input type="text" name="name" id="name" required maxlength="60" placeholder="Наприклад, Олена">
+      </div>
+      <div>
+        <label for="email">Електронна пошта</label>
+        <input type="email" name="email" id="email" required placeholder="name@example.com">
+      </div>
+      <div>
+        <label for="type">Тип повідомлення</label>
+        <select name="type" id="type" required>
+          <option value="">Оберіть тип…</option>
+          <option>Коментар</option>
+          <option>Відгук</option>
+          <option>Пропозиція</option>
+          <option>Скарга</option>
+        </select>
+      </div>
+      <div>
+        <span class="lbl">Хто живе у вас вдома?</span>
+        <label class="opt"><input type="radio" name="pet" value="cat"> 🐱 Кіт</label>
+        <label class="opt"><input type="radio" name="pet" value="dog"> 🐶 Собака</label>
+        <label class="opt"><input type="radio" name="pet" value="other"> 🐾 Інше</label>
+      </div>
+      <div>
+        <label for="message">Повідомлення</label>
+        <textarea name="message" id="message" rows="5" required maxlength="1000" placeholder="Ваш текст"></textarea>
+      </div>
+      <div>
+        <label for="agree" class="agree"><input type="checkbox" name="agree" id="agree" value="yes"> Згода на обробку персональних даних</label>
+      </div>
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit" class="btn">Надіслати</button>
+      <p id="status" role="status"></p>
+    </form>
+
+    <h2>Повідомлення</h2>
+    <div id="msgs"></div>
+    <p><button type="button" class="btn" id="clr">Очистити список</button></p>
+    <script src="contacts.js" defer></script>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026. Сайт «Невідомі цікавинки про пухнастиків»</p>
+  </footer>
+  <script src="totop.js" defer></script>
+</body>
+</html>
